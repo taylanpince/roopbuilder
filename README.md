@@ -149,4 +149,4 @@ This image is CPU-only. For Linux + NVIDIA, switch to a CUDA base image, install
 
 ## License
 
-MIT (or your choice).
+MIT.
